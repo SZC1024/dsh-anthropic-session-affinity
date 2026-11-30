@@ -469,7 +469,9 @@ test('works without settings service and strips internal header cleanly when ano
 test('bundle manifest, locales, patch, and icon satisfy DSH packaging constraints', () => {
   const pkg = JSON.parse(readFileSync(join(pkgDir, 'package.json'), 'utf8'))
   assert.equal(pkg.name, '@local/dsh-anthropic-session-affinity')
-  assert.equal(pkg.engines?.dsh, '^0.2.3-alpha.2')
+  // Wide enough for both the 0.2.2 release line and the 0.2.3 prereleases,
+  // because every API this plugin uses exists, unchanged, in both.
+  assert.equal(pkg.engines?.dsh, '>=0.2.2-rc.5 <0.3.0')
   assert.equal(pkg.dsh?.bundle?.patch, './cordis.patch.yml')
   assert.equal(pkg.exports['.'], './index.js')
   assert.equal(pkg.exports['./locale/*.json'], './locale/*.json')

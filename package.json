@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-anthropic-session-affinity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Injects the DSH session ID into Anthropic Messages metadata.user_id for per-session routing and prompt cache affinity.",
   "type": "module",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://github.com/SZC1024/dsh-anthropic-session-affinity#readme",
   "engines": {
-    "dsh": "^0.2.3-alpha.2"
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
   },
   "exports": {
     ".": "./index.js",
