@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Anthropic 会话亲和",
+    "description": "自动将当前 DSH 会话 ID 写入所有经 llm-pi-ai 发出的 Anthropic Messages 请求体的 metadata.user_id，让上游网关与多账号路由能按会话保持粘性并提升提示词缓存命中率。启用后自动生效，无需额外配置；自动跳过非 Anthropic 协议、不覆盖已有 metadata.user_id，关闭插件后立即恢复原始请求行为。"
+  }
+}

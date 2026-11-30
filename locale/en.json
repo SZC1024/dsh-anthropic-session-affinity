@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Anthropic session affinity",
+    "description": "Automatically writes the DSH session ID into metadata.user_id on all Anthropic Messages requests routed through llm-pi-ai so gateways and multi-account routers can preserve per-session prompt cache affinity. Active automatically with no configuration; skips non-Anthropic protocols, preserves any existing metadata.user_id, and leaves requests unchanged when disabled."
+  }
+}
